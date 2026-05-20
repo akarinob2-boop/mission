@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "Bash(\"/c/Program Files/Docker/Docker/resources/bin/docker.exe\" --version)",
+      "Read(//c/Program Files/**)",
+      "Bash(java -version)",
+      "Bash(mvn -version)"
+    ]
+  }
+}

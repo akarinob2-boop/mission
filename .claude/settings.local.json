@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wsl cat *)",
+      "Bash(wsl *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit: XiangLanOJ - Online Judge System *)",
+      "Read(//e/linshi/**)",
+      "Bash(tar -czf XiangLanOJ-main.tar.gz --exclude='node_modules' --exclude='.git' --exclude='target' --exclude='dist' --exclude='.vite' --exclude='data' XiangLanOJ-main/)",
+      "Bash(powershell *)",
+      "Bash(git config *)",
+      "Bash(git commit -m 'feat: initial commit - XiangLanOJ v1.0 *)"
+    ]
+  }
+}
